@@ -133,15 +133,15 @@ public class CtrlLibro {
                 JOptionPane.showMessageDialog(panel, "Datos invalidos.");
                 break;
             case "OK_AGREGADO":
-                JOptionPane.showMessageDialog(panel, "Producto agregado con exito.");
+                JOptionPane.showMessageDialog(panel, "Libro agregado con exito.");
                 limpiarFormulario();
                 break;
             case "OK_EDITADO":
-                JOptionPane.showMessageDialog(panel, "Producto editado con exito.");
+                JOptionPane.showMessageDialog(panel, "Libro editado con exito.");
                 limpiarFormulario();
                 break;
             case "OK_ELIMINADO":
-                JOptionPane.showMessageDialog(panel, "Producto eliminado con exito.");
+                JOptionPane.showMessageDialog(panel, "Libro eliminado con exito.");
                 limpiarFormulario();
                 break;
             case "ACTUALIZAR":
@@ -170,7 +170,7 @@ public class CtrlLibro {
             salida.writeObject("LISTAR");
             salida.flush();
         } catch (IOException ex) {
-            System.out.println("Error solicitando lista de productos: " + ex.getMessage());
+            System.out.println("Error solicitando lista de libros: " + ex.getMessage());
         }
     }
 
@@ -275,7 +275,7 @@ public class CtrlLibro {
         try {
 
             int confirmar = JOptionPane.showConfirmDialog(panel,
-                    "Esta seguro de eliminar el producto: "
+                    "Esta seguro de eliminar el libro: "
                     + panel.txtTitulo.getText() + "?",
                     "ELIMINAR",
                     JOptionPane.YES_NO_OPTION);
